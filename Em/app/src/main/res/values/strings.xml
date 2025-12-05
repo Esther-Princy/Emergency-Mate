@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Em</string>
+    <string name="google_places_api_key">YOUR_GOOGLE_PLACES_API_KEY</string>
+</resources>

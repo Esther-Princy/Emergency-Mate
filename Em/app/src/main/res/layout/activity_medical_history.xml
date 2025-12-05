@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/medicalHistoryLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FAFAFA">
+
+    <!-- Name Input -->
+    <EditText
+        android:id="@+id/nameInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/rounded_edittext"
+        android:hint="Name"
+        android:inputType="textPersonName"
+        android:padding="12dp"
+        android:textColor="#333333"
+        android:textColorHint="#888888"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- Age Input -->
+    <EditText
+        android:id="@+id/ageInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/rounded_edittext"
+        android:hint="Age"
+        android:inputType="number"
+        android:padding="12dp"
+        android:textColor="#333333"
+        android:textColorHint="#888888"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- Category Input -->
+    <EditText
+        android:id="@+id/categoryInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/rounded_edittext"
+        android:hint="Category (Fire/Hospital/Police)"
+        android:inputType="text"
+        android:padding="12dp"
+        android:textColor="#333333"
+        android:textColorHint="#888888"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- Condition Input -->
+    <EditText
+        android:id="@+id/conditionInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/rounded_edittext"
+        android:hint="Condition/Description"
+        android:inputType="textMultiLine"
+        android:padding="12dp"
+        android:textColor="#333333"
+        android:textColorHint="#888888"
+        tools:ignore="TouchTargetSizeCheck" />
+
+    <!-- Add Record Button -->
+    <Button
+        android:id="@+id/addMedicalBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Add Record"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/rounded_button"
+        android:padding="12dp"
+        android:layout_marginBottom="16dp"
+        android:textSize="16sp" />
+
+    <!-- Export PDF Button -->
+    <Button
+        android:id="@+id/exportPdfBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Export PDF"
+        android:textColor="#00796B"
+        android:layout_marginBottom="16dp"
+        android:textSize="16sp"
+        android:background="?android:attr/selectableItemBackground" />
+
+    <!-- RecyclerView for Medical History Records -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/medicalRecycler"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+</LinearLayout>
